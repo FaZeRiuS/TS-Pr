@@ -10,6 +10,7 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/modal.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
 	<body class="homepage is-preload">
@@ -372,6 +373,21 @@
 				</div>
 
 		</div>
+					<!-- Кнопка для відкриття модалки -->
+			<button id="openModal" class="btn">Відкрити модальне вікно</button>
+
+			<!-- Модальне вікно -->
+			<div class="modal" id="modal">
+			<div class="modal-content">
+				<h2>Модальне вікно</h2>
+				<p>Це приклад модального вікна з інтерактивністю.</p>
+				<button id="closeModal" class="btn">Закрити</button>
+			</div>
+			</div>
+
+			<!-- Контейнер для виводу постів -->
+			<section id="posts"></section>
+
 
 		<!-- Scripts -->
 			<script src="assets/js/jquery.min.js"></script>
